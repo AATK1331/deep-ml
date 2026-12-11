@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:52:15.569Z",
+  "generated_at": "2026-12-11T08:34:53.238Z",
   "items": {
     "math:187": {
       "kind": "math",
@@ -361,6 +361,17 @@
       "last_pushed_at": "2026-12-11T01:52:14.356Z",
       "language": "python",
       "lines": 68
+    },
+    "math:192": {
+      "kind": "math",
+      "id": "192",
+      "title": "The Weisfeiler-Lehman Test and What Message Passing Cannot Distinguish",
+      "difficulty": "medium",
+      "category": "Graph Neural Networks",
+      "url": "https://www.deep-ml.com/math-problems/192",
+      "path": "math/0192-the-weisfeiler-lehman-test-and-what-message-passing-cannot-distinguish",
+      "first_solved_at": "2026-12-11T08:34:51.509Z",
+      "last_pushed_at": "2026-12-11T08:34:51.509Z"
     }
   }
 }

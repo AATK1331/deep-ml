@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**29** solved · 21 problems · 0 labs · 8 math · 0 intuition
+**30** solved · 21 problems · 0 labs · 9 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -45,6 +45,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Over-Smoothing: Message Passing as a Low-Pass Filter](https://www.deep-ml.com/math-problems/191) | medium | 2026-11-17 | [solution](math/0191-over-smoothing-message-passing-as-a-low-pass-filter) |
 | [Roofline: Time is the Max of Bytes/BW and FLOPs/Peak](https://www.deep-ml.com/math-problems/64) | medium | 2026-11-09 | [solution](math/0064-roofline-time-is-the-max-of-bytes-bw-and-flops-peak) |
 | [The Graph Laplacian, Its Eigenvectors and Spectral Clustering](https://www.deep-ml.com/math-problems/189) | medium | 2026-10-31 | [solution](math/0189-the-graph-laplacian-its-eigenvectors-and-spectral-clustering) |
+| [The Weisfeiler-Lehman Test and What Message Passing Cannot Distinguish](https://www.deep-ml.com/math-problems/192) | medium | 2026-12-11 | [solution](math/0192-the-weisfeiler-lehman-test-and-what-message-passing-cannot-distinguish) |
 | [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2026-10-31 | [solution](math/0016-eigendecomposition-and-svd) |
 
 ---
