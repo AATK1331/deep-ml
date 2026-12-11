@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T01:22:05.122Z",
+  "generated_at": "2026-12-11T01:52:15.569Z",
   "items": {
     "math:187": {
       "kind": "math",
@@ -348,6 +348,19 @@
       "last_pushed_at": "2026-11-23T01:22:04.075Z",
       "language": "python",
       "lines": 38
+    },
+    "problem:1480": {
+      "kind": "problem",
+      "id": "1480",
+      "title": "Measuring Over-Smoothing with Dirichlet Energy",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1480",
+      "path": "problems/1480-measuring-over-smoothing-with-dirichlet-energy",
+      "first_solved_at": "2026-12-11T01:52:14.356Z",
+      "last_pushed_at": "2026-12-11T01:52:14.356Z",
+      "language": "python",
+      "lines": 68
     }
   }
 }

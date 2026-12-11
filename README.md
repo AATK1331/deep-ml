@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**28** solved · 20 problems · 0 labs · 8 math
+**29** solved · 21 problems · 0 labs · 8 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -27,6 +27,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [GraphSAGE: Mean and Pool Aggregators with Neighbor Sampling](https://www.deep-ml.com/problems/1475) | medium | 2026-11-12 | [solution](problems/1475-graphsage-mean-and-pool-aggregators-with-neighbor-sampling) |
 | [Implement Graph Convolution Network (GCN) Layer](https://www.deep-ml.com/problems/453) | medium | 2026-11-09 | [solution](problems/0453-implement-graph-convolution-network-gcn-layer) |
 | [KV Cache for Efficient Autoregressive Attention](https://www.deep-ml.com/problems/376) | medium | 2026-11-23 | [solution](problems/0376-kv-cache-for-efficient-autoregressive-attention) |
+| [Measuring Over-Smoothing with Dirichlet Energy](https://www.deep-ml.com/problems/1480) | medium | 2026-12-11 | [solution](problems/1480-measuring-over-smoothing-with-dirichlet-energy) |
 | [Message Passing with Edge Features and Scatter Aggregation](https://www.deep-ml.com/problems/1478) | medium | 2026-11-16 | [solution](problems/1478-message-passing-with-edge-features-and-scatter-aggregation) |
 | [Number of Islands (Grid Connected Components)](https://www.deep-ml.com/problems/1186) | medium | 2026-11-01 | [solution](problems/1186-number-of-islands-grid-connected-components) |
 | [PageRank by Power Iteration](https://www.deep-ml.com/problems/1473) | medium | 2026-11-07 | [solution](problems/1473-pagerank-by-power-iteration) |
