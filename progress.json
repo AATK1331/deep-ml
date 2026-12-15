@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:34:53.238Z",
+  "generated_at": "2026-12-15T02:53:46.837Z",
   "items": {
     "math:187": {
       "kind": "math",
@@ -372,6 +372,19 @@
       "path": "math/0192-the-weisfeiler-lehman-test-and-what-message-passing-cannot-distinguish",
       "first_solved_at": "2026-12-11T08:34:51.509Z",
       "last_pushed_at": "2026-12-11T08:34:51.509Z"
+    },
+    "problem:1481": {
+      "kind": "problem",
+      "id": "1481",
+      "title": "Weisfeiler-Lehman Color Refinement and the 1-WL Test",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1481",
+      "path": "problems/1481-weisfeiler-lehman-color-refinement-and-the-1-wl-test",
+      "first_solved_at": "2026-12-15T02:53:43.626Z",
+      "last_pushed_at": "2026-12-15T02:53:43.626Z",
+      "language": "python",
+      "lines": 56
     }
   }
 }

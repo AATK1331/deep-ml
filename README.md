@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**30** solved · 21 problems · 0 labs · 9 math · 0 intuition
+**31** solved · 22 problems · 0 labs · 9 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -33,6 +33,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [PageRank by Power Iteration](https://www.deep-ml.com/problems/1473) | medium | 2026-11-07 | [solution](problems/1473-pagerank-by-power-iteration) |
 | [QK and OV Circuits from Head Weights](https://www.deep-ml.com/problems/1614) | medium | 2026-11-07 | [solution](problems/1614-qk-and-ov-circuits-from-head-weights) |
 | [Spectral Clustering via Graph Laplacian](https://www.deep-ml.com/problems/824) | medium | 2026-11-08 | [solution](problems/0824-spectral-clustering-via-graph-laplacian) |
+| [Weisfeiler-Lehman Color Refinement and the 1-WL Test](https://www.deep-ml.com/problems/1481) | hard | 2026-12-15 | [solution](problems/1481-weisfeiler-lehman-color-refinement-and-the-1-wl-test) |
 
 ## Math
 
